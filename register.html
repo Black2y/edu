@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="head">
+        <div class="head__container__logo">
+            <a href="index.html" class="logo">PLACEHOLDER</a>
+        </div>
+        <div class="head__nav__container">
+            <a href="login.html" class="nav__item">Login</a>
+            <a href="register.html" class="nav__item">Register</a>
+        </div>
+    </header>
+    <form class="form" action="register_script.php" method="post">
+        <input type="text" placeholder="login" name="login" required>
+        <input placeholder="password" type="password" id="password" name="password" 
+           minlength="8" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).+$" required>
+        <small>Минимум 8 символов, заглавные и строчные буквы, цифры</small>
+        <input type="text" placeholder="ФИО" name="LNS" required>
+        <input type="email" placeholder="email" name="email" required>
+        <input type="text" placeholder="phone" name="phone" required>
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
